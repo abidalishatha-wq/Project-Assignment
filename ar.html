@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bead Studio — AR Preview</title>
+  <link rel="stylesheet" href="style.css?v=5" />
+</head>
+<body data-page="ar">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="images/marqeez-logo.png" alt="Marqeez Jewellery"></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="ar.html" class="active">AR Preview</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" id="cart-link">Cart <span id="cart-count" class="cart-badge hidden">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="page-title">AR Preview</h1>
+        <p class="page-desc">Visualise your jewellery design in 3D and augmented reality.</p>
+
+        <div class="ar-grid">
+
+          <!-- Camera Try-On -->
+          <div>
+            <h2 class="section-title">Camera Try-On</h2>
+            <p class="section-sub">Start your camera, then drag and resize the bead to try it on.</p>
+            <div class="ar-panel">
+              <div class="ar-stage" id="ar-stage">
+                <video id="ar-video" playsinline autoplay muted></video>
+                <img id="ar-overlay" alt="Selected bead" draggable="false" />
+                <div class="ar-placeholder" id="ar-placeholder">Tap “Start Camera” to try the beads on yourself.</div>
+              </div>
+              <div class="ar-controls">
+                <button class="btn btn-primary" id="ar-camera-btn" type="button">Start Camera</button>
+                <label class="ar-size">Size
+                  <input type="range" id="ar-size" min="40" max="240" value="110" />
+                </label>
+              </div>
+              <p class="ar-hint">Tip: drag the bead to position it, use the slider to resize. Pick a different bead below.</p>
+              <div class="ar-thumbs" id="ar-thumbs"></div>
+            </div>
+          </div>
+
+          <!-- Customise Your Design -->
+          <div>
+            <h2 class="section-title">Customise Your Design</h2>
+            <p class="section-sub">Choose your bead, length and quantity.</p>
+            <div class="ar-panel">
+              <div class="ar-option">
+                <label for="ar-bead">Bead</label>
+                <select id="ar-bead"></select>
+              </div>
+              <div class="ar-option">
+                <label for="ar-length">Length</label>
+                <select id="ar-length">
+                  <option>16" Choker</option>
+                  <option selected>18" Necklace</option>
+                  <option>20" Necklace</option>
+                  <option>7.5" Bracelet</option>
+                </select>
+              </div>
+              <div class="ar-option">
+                <label for="ar-qty">Quantity</label>
+                <input type="number" id="ar-qty" min="1" value="1" />
+              </div>
+
+              <div class="ar-summary">
+                <span class="label">Total</span>
+                <span class="total" id="ar-total">$0</span>
+              </div>
+
+              <button class="btn btn-primary btn-cart" id="ar-add" type="button" style="border-radius:20px;">Add to Cart</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <span class="footer-logo"><img src="images/marqeez-logo.png" alt="Marqeez Jewellery"></span>
+    <div class="footer-links">
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms of Service</a>
+      <span class="copyright">&copy; 2026 Marqeez Jewellery</span>
+    </div>
+  </footer>
+
+  <script src="script.js?v=5"></script>
+</body>
+</html>

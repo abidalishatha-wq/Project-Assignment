@@ -1,0 +1,138 @@
+{
+  "categories": [
+    {
+      "id": "Beads",
+      "label": "Beads",
+      "image": "images/cropped/cat-Beads.png?v=8"
+    },
+    {
+      "id": "Gemstones",
+      "label": "Gemstones",
+      "image": "images/cropped/cat-Gemstones.png?v=8"
+    },
+    {
+      "id": "Findings",
+      "label": "Jewellery Findings",
+      "image": "images/cropped/cat-Findings.png?v=8"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Glass Beads",
+      "category": "Beads",
+      "description": "Faceted deep red glass beads, perfect for jewellery making.",
+      "image": "images/cropped/p1.png?v=8",
+      "price": 5,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Metal Beads",
+      "category": "Beads",
+      "description": "Decorative metal beads with enamel detailing.",
+      "image": "images/cropped/p2.png?v=8",
+      "price": 12,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Pearl Beads",
+      "category": "Beads",
+      "description": "Classic freshwater-style pearl beads with a soft lustre.",
+      "image": "images/cropped/p3.png?v=8",
+      "price": 8,
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Gold Beads",
+      "category": "Beads",
+      "description": "Polished gold-tone beads for warm, elegant designs.",
+      "image": "images/cropped/p4.png?v=8",
+      "price": 9,
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Green Quartz",
+      "category": "Gemstones",
+      "description": "Natural green quartz beads for elegant jewellery designs.",
+      "image": "images/cropped/p5.png?v=8",
+      "price": 25,
+      "featured": true
+    },
+    {
+      "id": 6,
+      "title": "Tiger's Eye",
+      "category": "Gemstones",
+      "description": "Polished tiger's eye beads with golden banding.",
+      "image": "images/cropped/p6.png?v=8",
+      "price": 22,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Rose Quartz",
+      "category": "Gemstones",
+      "description": "Soft pink rose quartz beads for delicate designs.",
+      "image": "images/cropped/p8.png?v=8",
+      "price": 26,
+      "featured": false
+    },
+    {
+      "id": 9,
+      "title": "Gold Earring Hooks",
+      "category": "Findings",
+      "description": "Gold-tone fish-hook earring findings for DIY jewellery.",
+      "image": "images/cropped/p9.png?v=8",
+      "price": 3,
+      "featured": true
+    },
+    {
+      "id": 10,
+      "title": "Gold Beads",
+      "category": "Findings",
+      "description": "Decorative gold-tone beads to finish your designs.",
+      "image": "images/cropped/p10.png?v=8",
+      "price": 4,
+      "featured": false
+    },
+    {
+      "id": 11,
+      "title": "Silver Beads",
+      "category": "Findings",
+      "description": "Decorative silver-tone beads to finish your designs.",
+      "image": "images/cropped/p11.png?v=8",
+      "price": 3,
+      "featured": false
+    },
+    {
+      "id": 12,
+      "title": "Silver Charms",
+      "category": "Findings",
+      "description": "Silver-tone charms and connectors for finishing.",
+      "image": "images/cropped/p12.png?v=8",
+      "price": 4,
+      "featured": false
+    },
+    {
+      "id": 13,
+      "title": "Pins",
+      "category": "Findings",
+      "description": "Jewellery pins for linking beads, drops and dangles.",
+      "image": "images/cropped/p13.png?v=8",
+      "price": 2,
+      "featured": false
+    },
+    {
+      "id": 15,
+      "title": "Black Onyx",
+      "category": "Gemstones",
+      "description": "Sleek black onyx beads for bold, elegant designs.",
+      "image": "images/cropped/p15.png?v=8",
+      "price": 26,
+      "featured": false
+    }
+  ]
+}

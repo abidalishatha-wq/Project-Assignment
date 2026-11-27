@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bead Studio — Contact</title>
+  <link rel="stylesheet" href="style.css?v=5" />
+</head>
+<body data-page="contact">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="images/marqeez-logo.png" alt="Marqeez Jewellery"></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="ar.html">AR Preview</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="cart.html" id="cart-link">Cart <span id="cart-count" class="cart-badge hidden">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="page-title">Contact</h1>
+        <p class="page-desc">Get in touch with our jewellery specialists — we're happy to help.</p>
+
+        <!-- Form area -->
+        <div id="form-area">
+          <div class="form-grid">
+
+            <!-- LEFT: Contact Form -->
+            <div>
+              <p class="section-title">Send a Message</p>
+
+              <div class="field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" placeholder="Your name" />
+              </div>
+
+              <div class="field">
+                <label for="email">Email address</label>
+                <input type="email" id="email" placeholder="your@email.com" />
+              </div>
+
+              <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic">
+                  <option value="">Select a topic…</option>
+                  <option>Custom jewellery enquiry</option>
+                  <option>Order status</option>
+                  <option>Repairs &amp; resizing</option>
+                  <option>General question</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="msg">Message</label>
+                <textarea id="msg" placeholder="How can we help?"></textarea>
+              </div>
+            </div>
+
+            <!-- RIGHT: Contact Info -->
+            <div>
+              <p class="section-title">Our Details</p>
+              <div class="info-panel">
+                <div class="info-row">
+                  <span class="icon">📞</span>
+                  <span><strong>Call us</strong>+64 20 4056 0490</span>
+                </div>
+                <div class="info-row">
+                  <span class="icon">✉️</span>
+                  <span><strong>Email</strong>info@marqeezjewellery.co.nz</span>
+                </div>
+                <div class="info-row">
+                  <span class="icon">🕐</span>
+                  <span><strong>Hours</strong>Mon–Sat 9am–5:30pm</span>
+                </div>
+                <div class="info-row">
+                  <span class="icon">💬</span>
+                  <span><strong>Response time</strong>Within 24 hours</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="btn-wrap">
+            <button class="btn btn-primary" id="contact-submit" type="button">Send Message</button>
+          </div>
+        </div>
+
+        <!-- Success state -->
+        <div class="success" id="success">
+          <div class="success-icon">✅</div>
+          <h3>Message Sent!</h3>
+          <p>Your message has been sent.<br>We'll be in touch within 24 hours.</p>
+          <a id="contact-reset">Send another message</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <span class="footer-logo"><img src="images/marqeez-logo.png" alt="Marqeez Jewellery"></span>
+    <div class="footer-links">
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms of Service</a>
+      <span class="copyright">&copy; 2026 Marqeez Jewellery</span>
+    </div>
+  </footer>
+
+  <script src="script.js?v=5"></script>
+</body>
+</html>
